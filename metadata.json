@@ -1,0 +1,5 @@
+{
+  "name": "MediForecast AI",
+  "description": "An end-to-end medicine demand and shortage forecasting system providing interactive dashboards, real-time predictions, and deep technical insights into the underlying machine learning pipeline.",
+  "requestFramePermissions": []
+}
